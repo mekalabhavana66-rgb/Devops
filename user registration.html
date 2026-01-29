@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>user registration from </title>
+    <script>
+        function validate form(){
+        var name = document.get element byID("name").value;
+        var email= document.get element byID("email").value;
+        vara password = document.get element byID("password").value;
+        if (name ==""// email == "" // password == ""){
+        alert("all fields are reguired!");
+        return false;
+        }else{
+        alert("registration successfull);
+        return true;
+           }
+        }
+    </script>
+</head>
+<body>
+<h2>event registration form</h2>
+<form onsubmit="return validateform()">
+    name:<input type="text" id="name"><br><br>
+    email:<input type="email" id="email"><br><br>
+    password:<input type="password" id="password"><br><br>
+    <input type="submit" value="register">
+</form>
+</body>
+</html>
